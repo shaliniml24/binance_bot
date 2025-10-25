@@ -1,0 +1,26 @@
+2025-10-25 18:22:12,988 - __main__ - INFO - Bot initialized - Testnet: True
+2025-10-25 18:22:13,615 - __main__ - ERROR - API connection failed: APIError(code=-2014): API-key format invalid.
+2025-10-25 18:25:36,092 - __main__ - INFO - REQUEST - MARKET ORDER: {
+  "symbol": "ETHUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "quantity": 0.1
+}
+2025-10-25 18:43:26,977 - __main__ - INFO - Bot initialized - Testnet: True
+2025-10-25 18:43:27,777 - __main__ - ERROR - API connection failed: APIError(code=-2014): API-key format invalid.
+2025-10-25 18:45:32,955 - __main__ - INFO - REQUEST - MARKET ORDER: {
+  "symbol": "ETHUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "quantity": 0.1
+}
+2025-10-25 18:46:41,316 - __main__ - INFO - REQUEST - LIMIT ORDER: {
+  "symbol": "ETHUSDT",
+  "side": "SELL",
+  "type": "LIMIT",
+  "quantity": 1.0,
+  "price": 10.0,
+  "timeInForce": "GTC"
+}
+2025-10-25 18:46:42,367 - __main__ - ERROR - Quantity 1.0 doesn't match step size 0.001
+2025-10-25 18:46:53,603 - __main__ - ERROR - Failed to get balance: APIError(code=-2014): API-key format invalid.
